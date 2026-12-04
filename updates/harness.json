@@ -3,16 +3,16 @@
   "product": "gewumind-harness",
   "channel": "stable",
   "version": "0.1.2",
-  "publishedAt": "2026-12-04T07:17:32Z",
-  "notes": "0.1.2：更新检查/下载改用系统代理网络栈（修复代理/VPN 下 fetch failed）；增加 GitHub Release 备用清单。Windows/Linux 同步。",
+  "publishedAt": "2026-12-04T07:33:17Z",
+  "notes": "0.1.2：更新检查/下载走系统代理（修复 fetch failed）；GitHub 备用清单；新增 GewuMind 系统图标（安装器/快捷方式/任务栏/AppImage）；Windows/Linux 同步。",
   "notesUrl": "https://gewumind.com/",
   "files": {
     "linux": {
       "name": "GewuMind-Harness-0.1.2.AppImage",
       "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.2/GewuMind-Harness-0.1.2.AppImage",
-      "size": 302669347,
-      "sha512": "wtLebAIDCsOMK2jNeQzMXSzgs/IogsVUl18a4psFYeKQF+iBzKnjksnR91TZ/CcORexQ0gTPNQHxFFDwLEANxw==",
-      "sha256": "5fe653e95124ae7cdf32f90eaaf622c34b6f23f346c280b3ed0c59f36b6fd205"
+      "size": 302726824,
+      "sha512": "1PktRgyTQoomTcqpIEIck5ap9mlNS3d+cGZmwxHY0jzg0vWsm+FM/k3Pg+15QcJnccHcmIf/g/k1tgWFNi605A==",
+      "sha256": "df9045a9732b2f6bd3b5b56a0337a9177b3f9c0e0781b7c6fd77608b47e3a3c7"
     },
     "win": {
       "name": "GewuMind-Harness-0.1.2.exe",
