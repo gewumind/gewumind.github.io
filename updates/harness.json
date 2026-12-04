@@ -3,8 +3,8 @@
   "product": "gewumind-harness",
   "channel": "stable",
   "version": "0.1.1",
-  "publishedAt": "2026-12-04T06:09:13Z",
-  "notes": "0.1.1：Windows 安装包（NSIS，支持覆盖升级）；Windows 运行时支持（一键 JDK/MySQL、start.bat/端口/进程）；第三方许可清单。Linux AppImage 同步更新。",
+  "publishedAt": "2026-12-04T06:18:26Z",
+  "notes": "0.1.1：Windows 安装包（NSIS，支持覆盖升级）；Windows 运行时支持（一键 JDK/MySQL、start.bat/端口/进程）；第三方许可清单；新增启动日志（%USERPROFILE%\\.gewumind-harness\\logs\\harness.log）。Linux AppImage 同步更新。",
   "notesUrl": "https://gewumind.com/",
   "files": {
     "linux": {
@@ -17,9 +17,9 @@
     "win": {
       "name": "GewuMind-Harness-0.1.1.exe",
       "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.1/GewuMind-Harness-0.1.1.exe",
-      "size": 245817864,
-      "sha512": "MRYJjIy3uk04YELeWoZ92qZLDPq3qiNjFTVM/kpiCF6fHPnAOZxxa89t4qMpGGBzngsjJI/HbqQAWbVwYxoo1A==",
-      "sha256": "aa76aee547c9d5776dcc970b34259473450618a45e9d1e6a3f4f9d4b03f2eb5b"
+      "size": 245704268,
+      "sha512": "7Nruy4IAZtXt7yrIvM/uLvbUGE1a/6WmC4mkjPIoNwLT8kTb2It5VjyecBaJaB+484pzqz7PdSwaaV6RwbqSfA==",
+      "sha256": "aaf56f878bde501b0fa00be10837e65b8fa8e7dcb856d22da69158ceef1fc5d4"
     }
   }
 }
