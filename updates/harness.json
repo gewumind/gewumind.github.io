@@ -2,24 +2,17 @@
   "schema": 1,
   "product": "gewumind-harness",
   "channel": "stable",
-  "version": "0.1.4",
-  "publishedAt": "2026-12-04T09:06:32Z",
-  "notes": "0.1.4：初始化可选中文/英文（界面 + 生成应用，英文运行时包按需下载）；修复语言切换后皮肤丢失导致显示 dsh 默认品牌；裁剪 dsh maps/types/跨平台原生包与 Electron locales，安装包更小。",
+  "version": "0.1.5",
+  "publishedAt": "2026-12-04T09:18:15Z",
+  "notes": "0.1.5：初始化可选中文/英文（界面 + 生成应用；英文运行时包按需下载）；修复语言切换后皮肤丢失显示 dsh 默认品牌；修复裁剪后缺少 @img/colour 导致 dsh 无法启动；安装包体积减小。",
   "notesUrl": "https://gewumind.com/",
   "files": {
     "linux": {
-      "name": "GewuMind-Harness-0.1.4.AppImage",
-      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.4/GewuMind-Harness-0.1.4.AppImage",
-      "size": 265250586,
-      "sha512": "Ho1QmA3P2JhTJBDMHEOWWkDFhy16CpniKsXv5cjNDx/RPNjt7M9WyPImn+6y8/qUQY5K7QEQw9xiE/TmrrK9cA==",
-      "sha256": "e43efdc155ba3bb80bfc32ac870cb4eeb695f1cec33ad71e71abf7ad80fbd38d"
-    },
-    "win": {
-      "name": "GewuMind-Harness-0.1.4.exe",
-      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.4/GewuMind-Harness-0.1.4.exe",
-      "size": 224980139,
-      "sha512": "s//j7WPfLhe6cDowsEVdjgA9H5PA5EaKfNI58KwfyOqQRK5isz3uJf6inkW57nEmtBani9S3bACRTfNiMVeaOA==",
-      "sha256": "1620af55c8df9b2d4d970cc2c9f0a9bff32350f98b9be051fd7ce7278ff6716e"
+      "name": "GewuMind-Harness-0.1.5.AppImage",
+      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.5/GewuMind-Harness-0.1.5.AppImage",
+      "size": 265262844,
+      "sha512": "h35xJSZh6n8AL3+OD76DjRad6q8EFcsls10aZlWN+5BpVtsqI1B1xbQx/mCTRYSFkSDkgjw9fgxlGfpviJeLbw==",
+      "sha256": "996471ea9ac2fca697b6ea9012d769d88d1f5fd77ae9e77b4169db5266dda262"
     }
   }
 }
