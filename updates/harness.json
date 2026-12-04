@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "product": "gewumind-harness",
+  "channel": "stable",
+  "version": "0.1.0",
+  "publishedAt": "2026-12-04T04:12:32Z",
+  "notes": "首个公开版本：项目空间、文档预览/编辑、版本更新检查。",
+  "notesUrl": "https://gewumind.com/",
+  "files": {
+    "linux": {
+      "name": "GewuMind-Harness-0.1.0.AppImage",
+      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.0/GewuMind-Harness-0.1.0.AppImage",
+      "size": 290401075,
+      "sha512": "UKr/WoeBBIE8+NHi+daUFMvFdsHaPRjnq6YuLwUeJt5CqRLM7ySqH9Nd8NKUsH0xpQ6Xd5/7E6htxph48ztCUg==",
+      "sha256": "9cf0f56175dd58167bdd8307039da1b6dcc134d72a9b1d261950bfd2ecb0a22e"
+    }
+  }
+}

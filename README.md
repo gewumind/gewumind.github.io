@@ -87,6 +87,18 @@ gewumind-github-html/
 - 配色改 `assets/css/style.css` 顶部 `:root` 变量（主色 `--indigo`）。
 - 后续新增案例项目时，在 `#ecosystem` 区块加一张卡片即可。
 
+## GewuMind Harness 更新清单与安装包
+
+- 更新清单：`updates/harness.json` → <https://gewumind.com/updates/harness.json>（客户端默认读取此地址）。
+- 安装包：放在**同一仓库**的 GitHub Releases（tag `harness-v<版本>`）。GitHub Pages 单文件上限 100MB，因此安装包不直接进仓库，只有小体积的清单提交到 `updates/`。
+- 发布流程（在 gewumind-harness 仓库）：
+  ```bash
+  npm run dist:linux                 # 产出 dist-app/GewuMind Harness-<版本>.AppImage
+  node scripts/publish-update.mjs --version <版本> --notes "更新说明" --push
+  ```
+  脚本会生成 `updates/harness.json`（含 size / sha512 / sha256）并提示 `gh release create` 命令；把 `dist-release/GewuMind-Harness-<版本>.<ext>` 上传到对应 Release 即完成发布。
+- 清单字段：`version`、`channel`、`notes`、`notesUrl`、`files.{linux,win,mac}.{url,size,sha512,sha256}`（sha512 为 base64 摘要）。
+
 ## 许可
 
 © GewuMind。logo 与文案版权归 GewuMind 所有。
