@@ -2,24 +2,31 @@
   "schema": 1,
   "product": "gewumind-harness",
   "channel": "stable",
-  "version": "0.1.5",
-  "publishedAt": "2026-12-04T09:18:46Z",
-  "notes": "0.1.5：初始化可选中文/英文（界面 + 生成应用；英文运行时包按需下载）；修复语言切换后皮肤丢失显示 dsh 默认品牌；修复裁剪后缺少 @img/colour 导致 dsh 无法启动；安装包体积减小。",
+  "version": "0.1.6",
+  "publishedAt": "2026-12-04T09:32:02Z",
+  "notes": "0.1.6：更新清单与安装包多源探测（GitHub + 多个代理），自动选用可达源；初始化中/英；0.1.5 的修复同步。",
   "notesUrl": "https://gewumind.com/",
   "files": {
     "linux": {
-      "name": "GewuMind-Harness-0.1.5.AppImage",
-      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.5/GewuMind-Harness-0.1.5.AppImage",
-      "size": 265262844,
-      "sha512": "h35xJSZh6n8AL3+OD76DjRad6q8EFcsls10aZlWN+5BpVtsqI1B1xbQx/mCTRYSFkSDkgjw9fgxlGfpviJeLbw==",
-      "sha256": "996471ea9ac2fca697b6ea9012d769d88d1f5fd77ae9e77b4169db5266dda262"
-    },
-    "win": {
-      "name": "GewuMind-Harness-0.1.5.exe",
-      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.5/GewuMind-Harness-0.1.5.exe",
-      "size": 224996471,
-      "sha512": "D+WOuUle7bmaKMcM9c9m54EP+s8aFGPBZqKTJy1nhayrFqkA/z5CcLmvjr7+axrEZaOr32H+VH5cvwY8/t5Isw==",
-      "sha256": "27151d0921e54934fdff6d6d4d2ca3464d08886e601dbe8655656fd6cadb96e4"
+      "name": "GewuMind-Harness-0.1.6.AppImage",
+      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.6/GewuMind-Harness-0.1.6.AppImage",
+      "size": 265266904,
+      "sha512": "a413kM7J/BE8nFag89dSsQ2byJHoM/dZDfSDu/9Yhd1PYaU5fTdFQ0zJzVVBcfhdvuFZnnOlguJ3p682CyIJOw==",
+      "sha256": "d0185f1da5bc76332bdfeed01731d629d87e9a6c566a4d4cd05220b092674994",
+      "mirrors": [
+        {
+          "source": "proxy",
+          "url": "https://ghproxy.net/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.6/GewuMind-Harness-0.1.6.AppImage"
+        },
+        {
+          "source": "proxy",
+          "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.6/GewuMind-Harness-0.1.6.AppImage"
+        },
+        {
+          "source": "proxy",
+          "url": "https://ghfast.top/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.6/GewuMind-Harness-0.1.6.AppImage"
+        }
+      ]
     }
   }
 }
