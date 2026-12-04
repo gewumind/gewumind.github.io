@@ -3,8 +3,8 @@
   "product": "gewumind-harness",
   "channel": "stable",
   "version": "0.1.0",
-  "publishedAt": "2026-12-04T04:12:32Z",
-  "notes": "首个公开版本：项目空间、文档预览/编辑、版本更新检查。",
+  "publishedAt": "2026-12-04T05:59:21Z",
+  "notes": "首个 Windows 安装包（NSIS，支持覆盖升级）；Linux AppImage 同版本。安装后内置 dsh 与项目空间，运行时支持 Windows 一键 JDK/MySQL。",
   "notesUrl": "https://gewumind.com/",
   "files": {
     "linux": {
@@ -13,6 +13,13 @@
       "size": 290401075,
       "sha512": "UKr/WoeBBIE8+NHi+daUFMvFdsHaPRjnq6YuLwUeJt5CqRLM7ySqH9Nd8NKUsH0xpQ6Xd5/7E6htxph48ztCUg==",
       "sha256": "9cf0f56175dd58167bdd8307039da1b6dcc134d72a9b1d261950bfd2ecb0a22e"
+    },
+    "win": {
+      "name": "GewuMind-Harness-0.1.0.exe",
+      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.0/GewuMind-Harness-0.1.0.exe",
+      "size": 245705347,
+      "sha512": "SrV9csGjUI+TKbc2x84Dh9K34hg/97A9EFvQnWf1D0nMkvPAufXpT9IaxMyNEjU7jPgrH0BvUj7Xa16AsRFUNA==",
+      "sha256": "6e61dd1f2fa6a316299bca7ace09bf6eb3cbf7b161dab8d459491da985936734"
     }
   }
 }
