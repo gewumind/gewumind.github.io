@@ -2,24 +2,17 @@
   "schema": 1,
   "product": "gewumind-harness",
   "channel": "stable",
-  "version": "0.1.2",
-  "publishedAt": "2026-12-04T07:33:53Z",
-  "notes": "0.1.2：更新检查/下载走系统代理（修复 fetch failed）；GitHub 备用清单；新增 GewuMind 系统图标（安装器/快捷方式/任务栏/AppImage）；Windows/Linux 同步。",
+  "version": "0.1.3",
+  "publishedAt": "2026-12-04T08:13:04Z",
+  "notes": "0.1.3：统一 GewuMind 官方图标（桌面/安装器/任务栏/侧边栏/首页），修复图标不一致；更新走系统代理 + 备用清单；Windows/Linux 同步。",
   "notesUrl": "https://gewumind.com/",
   "files": {
     "linux": {
-      "name": "GewuMind-Harness-0.1.2.AppImage",
-      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.2/GewuMind-Harness-0.1.2.AppImage",
-      "size": 302726824,
-      "sha512": "1PktRgyTQoomTcqpIEIck5ap9mlNS3d+cGZmwxHY0jzg0vWsm+FM/k3Pg+15QcJnccHcmIf/g/k1tgWFNi605A==",
-      "sha256": "df9045a9732b2f6bd3b5b56a0337a9177b3f9c0e0781b7c6fd77608b47e3a3c7"
-    },
-    "win": {
-      "name": "GewuMind-Harness-0.1.2.exe",
-      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.2/GewuMind-Harness-0.1.2.exe",
-      "size": 245874529,
-      "sha512": "7kuVqXdL+GLOiiadPsmLZOADGatC+ZnUKe8HlmdN27+Tx1+5ULZA8Ehynym+LIkcgFmpvywoKMQdppAOMbBn1Q==",
-      "sha256": "60c89220d2aa05ee2220e2e700ea0a41ae661bcff43307b6546e85304dbfba8e"
+      "name": "GewuMind-Harness-0.1.3.AppImage",
+      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.3/GewuMind-Harness-0.1.3.AppImage",
+      "size": 302735112,
+      "sha512": "ZN7EXKWC/ZFyDIF+G+AYGdg1BkhE9+g0rKN9nekKbKrK4+dYFpSriyXcPEDb3DJydhOS7+IOncZmi/4obsw+FQ==",
+      "sha256": "ccf76cd70ba93f46beb559c18a644ae59f8fc7fbb9e31d2b83eecd56e8919fb6"
     }
   }
 }
