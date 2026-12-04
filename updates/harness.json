@@ -9,14 +9,14 @@
   "files": {
     "linux": {
       "name": "GewuMind-Harness-0.1.6.AppImage",
-      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.6/GewuMind-Harness-0.1.6.AppImage",
+      "url": "https://ghfast.top/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.6/GewuMind-Harness-0.1.6.AppImage",
       "size": 265266904,
       "sha512": "a413kM7J/BE8nFag89dSsQ2byJHoM/dZDfSDu/9Yhd1PYaU5fTdFQ0zJzVVBcfhdvuFZnnOlguJ3p682CyIJOw==",
       "sha256": "d0185f1da5bc76332bdfeed01731d629d87e9a6c566a4d4cd05220b092674994",
       "mirrors": [
         {
-          "source": "proxy",
-          "url": "https://ghproxy.net/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.6/GewuMind-Harness-0.1.6.AppImage"
+          "source": "release",
+          "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.6/GewuMind-Harness-0.1.6.AppImage"
         },
         {
           "source": "proxy",
@@ -24,20 +24,20 @@
         },
         {
           "source": "proxy",
-          "url": "https://ghfast.top/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.6/GewuMind-Harness-0.1.6.AppImage"
+          "url": "https://ghproxy.net/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.6/GewuMind-Harness-0.1.6.AppImage"
         }
       ]
     },
     "win": {
       "name": "GewuMind-Harness-0.1.6.exe",
-      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.6/GewuMind-Harness-0.1.6.exe",
+      "url": "https://ghfast.top/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.6/GewuMind-Harness-0.1.6.exe",
       "size": 225032255,
       "sha512": "9lCKd3Af64bJlq7A667B4aLnt9Ii3OUX0PT/pd52Ta5j17rQizqJh2YscGtA2FPhrUmUa9JGoqE11mVWcwUrIw==",
       "sha256": "d58de2076a5a3f3c1b601a3caead83fd5c6969e2f6d3879d7c0a8fe7b3d6c798",
       "mirrors": [
         {
-          "source": "proxy",
-          "url": "https://ghproxy.net/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.6/GewuMind-Harness-0.1.6.exe"
+          "source": "release",
+          "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.6/GewuMind-Harness-0.1.6.exe"
         },
         {
           "source": "proxy",
@@ -45,7 +45,7 @@
         },
         {
           "source": "proxy",
-          "url": "https://ghfast.top/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.6/GewuMind-Harness-0.1.6.exe"
+          "url": "https://ghproxy.net/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.6/GewuMind-Harness-0.1.6.exe"
         }
       ]
     }
