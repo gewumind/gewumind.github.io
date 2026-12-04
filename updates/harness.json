@@ -3,7 +3,7 @@
   "product": "gewumind-harness",
   "channel": "stable",
   "version": "0.1.6",
-  "publishedAt": "2026-12-04T09:32:02Z",
+  "publishedAt": "2026-12-04T09:32:37Z",
   "notes": "0.1.6：更新清单与安装包多源探测（GitHub + 多个代理），自动选用可达源；初始化中/英；0.1.5 的修复同步。",
   "notesUrl": "https://gewumind.com/",
   "files": {
@@ -25,6 +25,27 @@
         {
           "source": "proxy",
           "url": "https://ghfast.top/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.6/GewuMind-Harness-0.1.6.AppImage"
+        }
+      ]
+    },
+    "win": {
+      "name": "GewuMind-Harness-0.1.6.exe",
+      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.6/GewuMind-Harness-0.1.6.exe",
+      "size": 225032255,
+      "sha512": "9lCKd3Af64bJlq7A667B4aLnt9Ii3OUX0PT/pd52Ta5j17rQizqJh2YscGtA2FPhrUmUa9JGoqE11mVWcwUrIw==",
+      "sha256": "d58de2076a5a3f3c1b601a3caead83fd5c6969e2f6d3879d7c0a8fe7b3d6c798",
+      "mirrors": [
+        {
+          "source": "proxy",
+          "url": "https://ghproxy.net/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.6/GewuMind-Harness-0.1.6.exe"
+        },
+        {
+          "source": "proxy",
+          "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.6/GewuMind-Harness-0.1.6.exe"
+        },
+        {
+          "source": "proxy",
+          "url": "https://ghfast.top/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.6/GewuMind-Harness-0.1.6.exe"
         }
       ]
     }
