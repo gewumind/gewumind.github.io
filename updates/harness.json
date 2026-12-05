@@ -3,7 +3,7 @@
   "product": "gewumind-harness",
   "channel": "stable",
   "version": "0.2.0",
-  "publishedAt": "2026-12-05T08:53:40Z",
+  "publishedAt": "2026-12-05T08:54:20Z",
   "notes": "0.2.0：项目导入/导出包（.zip）。导出包含 docs、magic-api 脚本和数据库 SQL（不含 runtime/JDK/MySQL）；导入会新建项目、安装运行时并恢复脚本与数据。",
   "notesUrl": "https://gewumind.com/",
   "files": {
@@ -21,6 +21,23 @@
         {
           "source": "proxy",
           "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.0/GewuMind-Harness-0.2.0.AppImage"
+        }
+      ]
+    },
+    "win": {
+      "name": "GewuMind-Harness-0.2.0.exe",
+      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.0/GewuMind-Harness-0.2.0.exe",
+      "size": 224992917,
+      "sha512": "lynmFJdWFg9Srv3UifstM3N74DYnGGcu1fKKrz+jfgyv86kUVEoE/2A7g6xWH+YVQbwdD9yI8Nm6CJUwGDd9yg==",
+      "sha256": "acc0a66327c38f4fc7bef67741f96bc11a365947fbadc3ca39b8ca11861af789",
+      "mirrors": [
+        {
+          "source": "proxy",
+          "url": "https://ghfast.top/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.0/GewuMind-Harness-0.2.0.exe"
+        },
+        {
+          "source": "proxy",
+          "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.0/GewuMind-Harness-0.2.0.exe"
         }
       ]
     }
