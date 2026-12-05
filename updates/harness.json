@@ -3,7 +3,7 @@
   "product": "gewumind-harness",
   "channel": "stable",
   "version": "0.1.8",
-  "publishedAt": "2026-12-05T02:51:57Z",
+  "publishedAt": "2026-12-05T02:52:33Z",
   "notes": "0.1.8：安装完成页的“启动 GewuMind Harness”勾选文案改为单行（中文/英文分别短文案），不再换行裁切；含 0.1.7 的升级写入修复。",
   "notesUrl": "https://gewumind.com/",
   "files": {
@@ -21,6 +21,23 @@
         {
           "source": "proxy",
           "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.8/GewuMind-Harness-0.1.8.AppImage"
+        }
+      ]
+    },
+    "win": {
+      "name": "GewuMind-Harness-0.1.8.exe",
+      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.8/GewuMind-Harness-0.1.8.exe",
+      "size": 224995234,
+      "sha512": "Y5m97NNEH8sPJSvORr2r2+D6Id/w4hkyVeRhM+08s5MSbRF/jWrs/cd2nAJvK6rYGIlyF30u1b8LucK/iQMPbA==",
+      "sha256": "de6d611401e5544d9772856c81781c8a87e9e95024047c135167103ef6b15b2f",
+      "mirrors": [
+        {
+          "source": "proxy",
+          "url": "https://ghfast.top/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.8/GewuMind-Harness-0.1.8.exe"
+        },
+        {
+          "source": "proxy",
+          "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.8/GewuMind-Harness-0.1.8.exe"
         }
       ]
     }
