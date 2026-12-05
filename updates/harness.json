@@ -3,7 +3,7 @@
   "product": "gewumind-harness",
   "channel": "stable",
   "version": "0.1.9",
-  "publishedAt": "2026-12-05T04:01:27Z",
+  "publishedAt": "2026-12-05T04:01:58Z",
   "notes": "0.1.9：隐藏侧边栏左上角的 logo 与 GewuMind Harness 文字（首页已有 logo，窗口标题已有名称），保留版本号/更新提示；含 0.1.8 完成页文案与 0.1.7 写入修复。",
   "notesUrl": "https://gewumind.com/",
   "files": {
@@ -21,6 +21,23 @@
         {
           "source": "proxy",
           "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.9/GewuMind-Harness-0.1.9.AppImage"
+        }
+      ]
+    },
+    "win": {
+      "name": "GewuMind-Harness-0.1.9.exe",
+      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.9/GewuMind-Harness-0.1.9.exe",
+      "size": 224995598,
+      "sha512": "3lV2HxQFNUCVLAr9Th0ctgqjQUn7VqJnodahb5KEbg6TWgOVoAkc3iDS+RCuEq1Kbb6Y8ZW3OZ3jCUw2z8Im7g==",
+      "sha256": "f0a7f7cd09eca3c08f61cde0af9a6a5b843fb58a9df9c482a4536909d98b4204",
+      "mirrors": [
+        {
+          "source": "proxy",
+          "url": "https://ghfast.top/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.9/GewuMind-Harness-0.1.9.exe"
+        },
+        {
+          "source": "proxy",
+          "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.1.9/GewuMind-Harness-0.1.9.exe"
         }
       ]
     }
