@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GewuMind Harness · 桌面版 AI 开发工作台 / Desktop AI dev workspace</title>
+  <meta name="description" content="GewuMind Harness 是 GewuMind Boot 的桌面版：描述业务，生成一个能运行、能打包、能私有化部署的管理后台。Windows / Linux 免费下载。" />
+  <link rel="canonical" href="https://gewumind.com/harness.html" />
+  <meta property="og:url" content="https://gewumind.com/harness.html" />
+  <meta property="og:title" content="GewuMind Harness · 桌面版 AI 开发工作台" />
+  <meta property="og:description" content="描述业务，得到能跑的后台。本地优先、免账号、开箱即用，Windows / Linux 免费下载。" />
+  <meta property="og:image" content="https://gewumind.com/assets/harness-main.png" />
+  <meta property="og:site_name" content="GewuMind" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+  <script data-goatcounter="https://gewumind.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <script src="assets/js/track.js" defer></script>
+</head>
+<body>
+<header class="nav" id="top">
+  <div class="container nav-inner">
+    <a class="brand" href="/">
+      <img src="assets/logo-mark.svg" alt="GewuMind" class="brand-mark" />
+      <span class="brand-text">Gewu<strong>Mind</strong> Harness</span>
+    </a>
+    <nav class="nav-links">
+      <a href="/"><span data-zh>首页</span><span data-en>Home</span></a>
+      <a href="#features"><span data-zh>特性</span><span data-en>Features</span></a>
+      <a href="#download"><span data-zh>下载</span><span data-en>Download</span></a>
+      <a href="#start"><span data-zh>快速开始</span><span data-en>Quick start</span></a>
+      <a data-zh href="/install.zh.html">安装器</a><a data-en href="/install.html">Installer</a>
+      <a data-zh href="/pricing.zh.html">价格</a><a data-en href="/pricing.html">Pricing</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="lang-switch" id="langSwitch" aria-label="Switch language">
+        <span class="lang-zh-label">中文</span>
+        <span class="lang-sep">/</span>
+        <span class="lang-en-label">EN</span>
+      </button>
+      <a class="btn btn-ghost" href="https://github.com/gewumind/gewumind.github.io/releases" target="_blank" rel="noopener">Releases</a>
+    </div>
+  </div>
+</header>
+
+<main>
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="hero-bg" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <span class="pill">
+        <span class="dot"></span>
+        <span data-zh>桌面版 · 本地优先 · 免费</span>
+        <span data-en>Desktop · local-first · free</span>
+      </span>
+      <h1>
+        <span data-zh>把一句话，<br />变成能跑的后台</span>
+        <span data-en>Turn a sentence into<br />a running admin app</span>
+      </h1>
+      <p class="lead">
+        <span data-zh>GewuMind Harness 把 <strong>GewuMind Boot</strong> 和 AI 开发工作台装进一个桌面应用：描述业务，自动生成需求/界面/数据库/接口设计并发布；项目空间、运行、打包、升级都在本地完成。无需账号，代码与数据都在你自己的机器上。</span>
+        <span data-en>GewuMind Harness bundles <strong>GewuMind Boot</strong> and an AI dev workspace into one desktop app: describe the business, get requirements/UI/database/API designs generated and published; project spaces, runtime, packaging and updates all run locally. No account, your code and data stay on your machine.</span>
+      </p>
+
+      <div class="hero-cta">
+        <a class="btn btn-primary" href="https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.0/GewuMind-Harness-0.2.0.exe" data-gc-event="harness/download-windows">
+          <span data-zh>下载 Windows 版</span><span data-en>Download for Windows</span>
+        </a>
+        <a class="btn btn-outline" href="https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.0/GewuMind-Harness-0.2.0.AppImage" data-gc-event="harness/download-linux">
+          <span data-zh>下载 Linux 版</span><span data-en>Download for Linux</span>
+        </a>
+        <a class="btn btn-outline" href="#start">
+          <span data-zh>如何开始</span><span data-en>How it works</span>
+        </a>
+      </div>
+
+      <p class="hero-release">
+        <span data-zh><strong>v0.2.0</strong> · Windows / Linux · 免费 · 未签名（SmartScreen 提示）</span>
+        <span data-en><strong>v0.2.0</strong> · Windows / Linux · free · unsigned (SmartScreen notice)</span>
+      </p>
+
+      <div class="hero-tags">
+        <span>Electron</span><span>dsh</span><span>magic-api</span><span>Spring Boot 3</span><span>MySQL</span><span>JDK 17</span>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <img src="assets/harness-main.png" alt="GewuMind Harness screenshot"
+           style="width:100%;border-radius:16px;border:1px solid var(--border-soft);box-shadow:0 24px 60px rgba(0,0,0,.42);display:block" />
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURES ============ -->
+<section class="section section-alt" id="features">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker"><span data-zh>为什么用它</span><span data-en>Why Harness</span></span>
+      <h2><span data-zh>本地优先，开箱即用</span><span data-en>Local-first, ready in minutes</span></h2>
+      <p><span data-zh>不依赖云端账号，不强制 SaaS；装好就能新建项目、生成后台、运行和打包。</span><span data-en>No cloud account, no forced SaaS: install, create a project, generate the backend, run and package it.</span></p>
+    </div>
+
+    <div class="grid grid-3 gap-lg">
+      <article class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg></div>
+        <h3><span data-zh>本地私有</span><span data-en>Local &amp; private</span></h3>
+        <p><span data-zh>项目、数据库、运行时都在本机；代码与数据属于你，内网也能用。</span><span data-en>Projects, database and runtime stay on your machine; the code and data are yours, works on intranets.</span></p>
+      </article>
+      <article class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/></svg></div>
+        <h3><span data-zh>开箱即用</span><span data-en>Ready out of the box</span></h3>
+        <p><span data-zh>一键准备 JDK 17 与 MySQL 8.4，新建项目自动分配端口/数据库。</span><span data-en>One-click JDK 17 and MySQL 8.4; new projects get a port and database automatically.</span></p>
+      </article>
+      <article class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M4 5h16M4 12h10M4 19h7"/><circle cx="18" cy="12" r="2"/></svg></div>
+        <h3><span data-zh>一句话生成</span><span data-en>Prompt to app</span></h3>
+        <p><span data-zh>描述业务，按「需求 → 界面 → 数据库 → 接口 → 发布」四阶段交付。</span><span data-en>Describe the business and deliver through requirements → UI → database → API → publish.</span></p>
+      </article>
+      <article class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M3 7h18M3 12h18M3 17h18"/></svg></div>
+        <h3><span data-zh>项目空间</span><span data-en>Project spaces</span></h3>
+        <p><span data-zh>每个项目独立空间：设计文档、运行/停止/重启、端口与数据库信息一目了然。</span><span data-en>One space per project: design docs, run/stop/restart, port and database at a glance.</span></p>
+      </article>
+      <article class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M4 21h16"/></svg></div>
+        <h3><span data-zh>打包与更新</span><span data-en>Package &amp; update</span></h3>
+        <p><span data-zh>一键打包部署；应用内检查更新、下载并升级（多源自动选择）。</span><span data-en>Package for deployment; check, download and upgrade in-app with multi-source fallback.</span></p>
+      </article>
+      <article class="card">
+        <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/><path d="M4 21h16"/></svg></div>
+        <h3><span data-zh>导入导出</span><span data-en>Import &amp; export</span></h3>
+        <p><span data-zh>项目包（.zip）包含文档、脚本和 SQL，方便备份、迁移和分享。</span><span data-en>Project packages (.zip) bundle docs, scripts and SQL for backup, migration and sharing.</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ DOWNLOAD ============ -->
+<section class="section" id="download">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker"><span data-zh>下载</span><span data-en>Download</span></span>
+      <h2><span data-zh>选择你的平台</span><span data-en>Choose your platform</span></h2>
+      <p><span data-zh>当前版本 v0.2.0，免费使用。安装包托管在 GitHub Releases。</span><span data-en>Current version v0.2.0, free to use. Installers are hosted on GitHub Releases.</span></p>
+    </div>
+
+    <div class="grid grid-2 gap-lg">
+      <article class="card">
+        <h3>Windows</h3>
+        <p><span data-zh>Windows 11（x64），约 215MB。未签名，首次运行请点“更多信息 → 仍要运行”。</span><span data-en>Windows 11 (x64), ~215MB. Unsigned; on first run choose “More info → Run anyway”.</span></p>
+        <p style="margin-top:16px"><a class="btn btn-primary" href="https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.0/GewuMind-Harness-0.2.0.exe" data-gc-event="harness/download-windows"><span data-zh>下载 .exe</span><span data-en>Download .exe</span></a></p>
+      </article>
+      <article class="card">
+        <h3>Linux</h3>
+        <p><span data-zh>Ubuntu 22.04+ / 主流发行版（x64），约 253MB AppImage。下载后 <code>chmod +x</code> 直接运行。</span><span data-en>Ubuntu 22.04+ / common distros (x64), ~253MB AppImage. <code>chmod +x</code> and run.</span></p>
+        <p style="margin-top:16px"><a class="btn btn-primary" href="https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.0/GewuMind-Harness-0.2.0.AppImage" data-gc-event="harness/download-linux"><span data-zh>下载 AppImage</span><span data-en>Download AppImage</span></a></p>
+      </article>
+    </div>
+
+    <div class="hero-release" style="margin-top:26px">
+      <span data-zh><strong>说明：</strong>首次新建项目会自动下载 JDK 17（约 190MB）与 MySQL 8.4（约 250MB），需要联网；数据目录在 <code>~/.gewumind-harness</code>（Windows 为 <code>%USERPROFILE%\.gewumind-harness</code>）。macOS 版本稍后提供。</span>
+      <span data-en><strong>Notes:</strong> the first project downloads JDK 17 (~190MB) and MySQL 8.4 (~250MB); network required. Data lives in <code>~/.gewumind-harness</code> (<code>%USERPROFILE%\.gewumind-harness</code> on Windows). macOS build coming later.</span>
+      <br />
+      <a href="https://github.com/gewumind/gewumind.github.io/releases" target="_blank" rel="noopener"><span data-zh>查看全部版本</span><span data-en>All releases</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ QUICK START ============ -->
+<section class="section section-alt" id="start">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker"><span data-zh>快速开始</span><span data-en>Quick start</span></span>
+      <h2><span data-zh>三步跑起来</span><span data-en>Three steps</span></h2>
+    </div>
+    <div class="grid grid-3 gap-lg">
+      <article class="card">
+        <h3>1. <span data-zh>安装并打开</span><span data-en>Install &amp; open</span></h3>
+        <p><span data-zh>Windows 直接运行安装包；Linux 运行 <code>chmod +x GewuMind-Harness-0.2.0.AppImage && ./GewuMind-Harness-0.2.0.AppImage</code>。</span><span data-en>On Windows run the installer; on Linux <code>chmod +x GewuMind-Harness-0.2.0.AppImage && ./GewuMind-Harness-0.2.0.AppImage</code>.</span></p>
+      </article>
+      <article class="card">
+        <h3>2. <span data-zh>新建项目空间</span><span data-en>Create a project space</span></h3>
+        <p><span data-zh>选择目录，自动准备 JDK/MySQL、分配端口与数据库；可选中英文。</span><span data-en>Pick a folder; JDK/MySQL, port and database are prepared automatically; choose Chinese or English.</span></p>
+      </article>
+      <article class="card">
+        <h3>3. <span data-zh>描述业务</span><span data-en>Describe the business</span></h3>
+        <p><span data-zh>在对话里说清楚要做什么，生成设计文档并发布；完成后可运行、预览、打包或导出项目包。</span><span data-en>Describe what you need, generate and publish it; then run, preview, package or export the project.</span></p>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <img src="assets/logo.svg" alt="GewuMind" class="footer-logo" />
+      <p><span data-zh>格物致知 · AI 驱动的低代码后端容器</span><span data-en>Wisdom through knowledge · AI-powered low-code backend</span></p>
+    </div>
+    <div class="footer-links">
+      <div>
+        <h5><span data-zh>产品</span><span data-en>Product</span></h5>
+        <a href="/"><span data-zh>首页</span><span data-en>Home</span></a>
+        <a href="/harness.html"><span data-zh>桌面版 Harness</span><span data-en>Desktop Harness</span></a>
+        <a href="/pricing.html"><span data-zh>价格</span><span data-en>Pricing</span></a>
+        <a href="/contact.html"><span data-zh>联系我们</span><span data-en>Contact</span></a>
+      </div>
+      <div>
+        <h5><span data-zh>法律</span><span data-en>Legal</span></h5>
+        <a href="/terms.html"><span data-zh>服务条款</span><span data-en>Terms of Service</span></a>
+        <a href="/privacy.html"><span data-zh>隐私政策</span><span data-en>Privacy Policy</span></a>
+        <a href="/license.html"><span data-zh>软件授权协议</span><span data-en>License Agreement</span></a>
+      </div>
+      <div>
+        <h5><span data-zh>资源</span><span data-en>Resources</span></h5>
+        <a href="/harness.html#download"><span data-zh>下载 Harness</span><span data-en>Harness downloads</span></a>
+        <a href="/install.html"><span data-zh>安装器</span><span data-en>Installer</span></a>
+        <a href="https://github.com/gewumind/gewumind.github.io/releases" target="_blank" rel="noopener"><span data-zh>全部版本</span><span data-en>All releases</span></a>
+      </div>
+      <div>
+        <h5><span data-zh>社区</span><span data-en>Community</span></h5>
+        <a href="https://github.com/gewumind" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://gitee.com/gewumind" target="_blank" rel="noopener">Gitee</a>
+        <a href="mailto:support@gewumind.com">support@gewumind.com</a>
+      </div>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="year">2026</span> GewuMind</span>
+    <span><span data-zh>内核基于 Apache-2.0 开源</span><span data-en>Core is open-sourced under Apache-2.0</span></span>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
