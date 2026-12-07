@@ -3,7 +3,7 @@
   "product": "gewumind-harness",
   "channel": "stable",
   "version": "0.2.1",
-  "publishedAt": "2026-12-07T09:17:50Z",
+  "publishedAt": "2026-12-07T09:18:30Z",
   "notes": "新增应用类型模板（admin-miniprogram / admin-uniapp）、项目包 format 2、模板上下文与模板 CLI；修复 uni-app 项目包导入/导出跳过构建目录。",
   "notesUrl": "https://gewumind.com/",
   "files": {
@@ -21,6 +21,23 @@
         {
           "source": "proxy",
           "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.1/GewuMind-Harness-0.2.1.AppImage"
+        }
+      ]
+    },
+    "win": {
+      "name": "GewuMind-Harness-0.2.1.exe",
+      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.1/GewuMind-Harness-0.2.1.exe",
+      "size": 225014131,
+      "sha512": "mlUXNmb0pcgxkmLYavmsNzCkAw1hJnJNnqvZDTjrxYrSbyZYCkYmu5wVtsAZc7j9ewy1xTkqHyJeCpn2sectyg==",
+      "sha256": "9cfd0091bf682c653ed7691f49b8faf7006cfc6f9307e5d49008c47d4fdc3345",
+      "mirrors": [
+        {
+          "source": "proxy",
+          "url": "https://ghfast.top/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.1/GewuMind-Harness-0.2.1.exe"
+        },
+        {
+          "source": "proxy",
+          "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.1/GewuMind-Harness-0.2.1.exe"
         }
       ]
     }
