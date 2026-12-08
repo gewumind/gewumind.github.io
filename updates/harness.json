@@ -2,42 +2,25 @@
   "schema": 1,
   "product": "gewumind-harness",
   "channel": "stable",
-  "version": "0.2.4",
-  "publishedAt": "2026-12-08T02:40:55Z",
-  "notes": "数据库改为由用户提供：创建项目前强制测试 MySQL 连接；新增数据库名字段（留空自动创建），校验库名；移除一键安装 MySQL 入口。",
+  "version": "0.2.6",
+  "publishedAt": "2026-12-08T03:02:31Z",
+  "notes": "数据库模式改为默认/自定义单选；自定义可填写 host/port/user/password/数据库名；保留免安装 MySQL 入口；优先使用本机 JDK，避免 JRE 下载超时。",
   "notesUrl": "https://gewumind.com/",
   "files": {
     "linux": {
-      "name": "GewuMind-Harness-0.2.4.AppImage",
-      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.4/GewuMind-Harness-0.2.4.AppImage",
-      "size": 265340883,
-      "sha512": "1aTqbMdPNzYJxBTGSackQtAZ/I4auO4ceEGMUj+0e18a1uq8Atp10WSgnhOF+5iDK0pK8PGvxY/Dhr1nT+jifg==",
-      "sha256": "46100b9c9f62cc28c7f109f5be79663e3571f1a978e8be0de111cfe6db521a1a",
+      "name": "GewuMind-Harness-0.2.6.AppImage",
+      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.6/GewuMind-Harness-0.2.6.AppImage",
+      "size": 265340872,
+      "sha512": "Z8MHWsuo68fM61f3FeheezxJ0If3v2TXQdpuNGPjCJn1TltLLYbDgSo2njgtFpk12lTScqHvLcwsnuGBvifShw==",
+      "sha256": "b53c82d657aca6b524d3d44a7b71387dd983b10bc5ed48076cd002d029d86ccc",
       "mirrors": [
         {
           "source": "proxy",
-          "url": "https://ghfast.top/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.4/GewuMind-Harness-0.2.4.AppImage"
+          "url": "https://ghfast.top/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.6/GewuMind-Harness-0.2.6.AppImage"
         },
         {
           "source": "proxy",
-          "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.4/GewuMind-Harness-0.2.4.AppImage"
-        }
-      ]
-    },
-    "win": {
-      "name": "GewuMind-Harness-0.2.4.exe",
-      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.4/GewuMind-Harness-0.2.4.exe",
-      "size": 225019196,
-      "sha512": "QR+ejSTqLuNZAU1vZ1yIV34xR3q6vrIAVPnUvzuqqEXLz4DW66ZXp8BbBE9WF/obRV0+xqRr1UY8rnFHpCIX2Q==",
-      "sha256": "7ffde3b96d663ca5333e8221c18111ee21c43bee142d09a049f5caf115734183",
-      "mirrors": [
-        {
-          "source": "proxy",
-          "url": "https://ghfast.top/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.4/GewuMind-Harness-0.2.4.exe"
-        },
-        {
-          "source": "proxy",
-          "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.4/GewuMind-Harness-0.2.4.exe"
+          "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.6/GewuMind-Harness-0.2.6.AppImage"
         }
       ]
     }
