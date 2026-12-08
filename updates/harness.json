@@ -3,7 +3,7 @@
   "product": "gewumind-harness",
   "channel": "stable",
   "version": "0.2.11",
-  "publishedAt": "2026-12-08T04:20:46Z",
+  "publishedAt": "2026-12-08T04:21:21Z",
   "notes": "修复 Windows start.bat 中文乱码：自动转 CRLF、添加 chcp 65001、正确引用路径；更新自动安装、无模型提示、开工大吉自动提交。",
   "notesUrl": "https://gewumind.com/",
   "files": {
@@ -21,6 +21,23 @@
         {
           "source": "proxy",
           "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.11/GewuMind-Harness-0.2.11.AppImage"
+        }
+      ]
+    },
+    "win": {
+      "name": "GewuMind-Harness-0.2.11.exe",
+      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.11/GewuMind-Harness-0.2.11.exe",
+      "size": 225035941,
+      "sha512": "weZKXFtbHujxXMQRqLCuzZmTt+Yub6K6qo/xQ7oDkHuO43seXYR63wtzYxKrgIqKnb7AULSJ+F6tYNWOZsxsMg==",
+      "sha256": "1d3dfd1c736598310c2c10f3f20d5a13acd29341f7127714123be2435b71c298",
+      "mirrors": [
+        {
+          "source": "proxy",
+          "url": "https://ghfast.top/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.11/GewuMind-Harness-0.2.11.exe"
+        },
+        {
+          "source": "proxy",
+          "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.11/GewuMind-Harness-0.2.11.exe"
         }
       ]
     }
