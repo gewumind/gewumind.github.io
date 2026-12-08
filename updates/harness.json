@@ -3,7 +3,7 @@
   "product": "gewumind-harness",
   "channel": "stable",
   "version": "0.2.2",
-  "publishedAt": "2026-12-08T01:40:18Z",
+  "publishedAt": "2026-12-08T01:40:51Z",
   "notes": "修复英文运行时下载中断/关闭窗口后无法再次初始化；下载改为并发安全、临时文件原子替换，失败自动清理；初始化进行中禁止关闭窗口。",
   "notesUrl": "https://gewumind.com/",
   "files": {
@@ -21,6 +21,23 @@
         {
           "source": "proxy",
           "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.2/GewuMind-Harness-0.2.2.AppImage"
+        }
+      ]
+    },
+    "win": {
+      "name": "GewuMind-Harness-0.2.2.exe",
+      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.2/GewuMind-Harness-0.2.2.exe",
+      "size": 225041265,
+      "sha512": "IGYRZ0A8tstocLgDmHlxMuNODjv6uAhF3Y02Ffy3AHExbqA+UdBVz9xGtrtByHtz8a6d5qaiNNn3/jRcvB0Wgw==",
+      "sha256": "f79a98ea74d927445f701d4c0be5fda33361d9d9315d32aff3418adf455d9a5d",
+      "mirrors": [
+        {
+          "source": "proxy",
+          "url": "https://ghfast.top/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.2/GewuMind-Harness-0.2.2.exe"
+        },
+        {
+          "source": "proxy",
+          "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.2/GewuMind-Harness-0.2.2.exe"
         }
       ]
     }
