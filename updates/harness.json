@@ -3,7 +3,7 @@
   "product": "gewumind-harness",
   "channel": "stable",
   "version": "0.2.4",
-  "publishedAt": "2026-12-08T02:40:19Z",
+  "publishedAt": "2026-12-08T02:40:55Z",
   "notes": "数据库改为由用户提供：创建项目前强制测试 MySQL 连接；新增数据库名字段（留空自动创建），校验库名；移除一键安装 MySQL 入口。",
   "notesUrl": "https://gewumind.com/",
   "files": {
@@ -21,6 +21,23 @@
         {
           "source": "proxy",
           "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.4/GewuMind-Harness-0.2.4.AppImage"
+        }
+      ]
+    },
+    "win": {
+      "name": "GewuMind-Harness-0.2.4.exe",
+      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.4/GewuMind-Harness-0.2.4.exe",
+      "size": 225019196,
+      "sha512": "QR+ejSTqLuNZAU1vZ1yIV34xR3q6vrIAVPnUvzuqqEXLz4DW66ZXp8BbBE9WF/obRV0+xqRr1UY8rnFHpCIX2Q==",
+      "sha256": "7ffde3b96d663ca5333e8221c18111ee21c43bee142d09a049f5caf115734183",
+      "mirrors": [
+        {
+          "source": "proxy",
+          "url": "https://ghfast.top/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.4/GewuMind-Harness-0.2.4.exe"
+        },
+        {
+          "source": "proxy",
+          "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.4/GewuMind-Harness-0.2.4.exe"
         }
       ]
     }
