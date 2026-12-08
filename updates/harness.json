@@ -3,7 +3,7 @@
   "product": "gewumind-harness",
   "channel": "stable",
   "version": "0.2.8",
-  "publishedAt": "2026-12-08T03:36:53Z",
+  "publishedAt": "2026-12-08T03:37:29Z",
   "notes": "Windows 下隐藏 MySQL、PowerShell、cmd 子进程控制台窗口；默认数据库使用免安装 MySQL；修复本机 JDK 复用与 cmd 路径。",
   "notesUrl": "https://gewumind.com/",
   "files": {
@@ -21,6 +21,23 @@
         {
           "source": "proxy",
           "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.8/GewuMind-Harness-0.2.8.AppImage"
+        }
+      ]
+    },
+    "win": {
+      "name": "GewuMind-Harness-0.2.8.exe",
+      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.8/GewuMind-Harness-0.2.8.exe",
+      "size": 225037459,
+      "sha512": "7mOFxgcFnWVxdc9hMlrdy3ntQSmesE6T7M7KoZ0M3Mc9xvdjmZXZgtjpDjsdkdW3dlJxjEFlxDoxt91kGo6Ifw==",
+      "sha256": "cfb66d4c5b0cf795f496f65b1b40e5d35c82a20f9889607f83300d42d548178e",
+      "mirrors": [
+        {
+          "source": "proxy",
+          "url": "https://ghfast.top/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.8/GewuMind-Harness-0.2.8.exe"
+        },
+        {
+          "source": "proxy",
+          "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.8/GewuMind-Harness-0.2.8.exe"
         }
       ]
     }
