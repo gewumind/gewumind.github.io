@@ -3,7 +3,7 @@
   "product": "gewumind-harness",
   "channel": "stable",
   "version": "0.2.3",
-  "publishedAt": "2026-12-08T02:02:42Z",
+  "publishedAt": "2026-12-08T02:03:20Z",
   "notes": "新增一键免安装 MySQL（Linux/Windows）：自动启动，root 密码 Wang@0405，lower_case_table_names=1，允许任意 IP；Windows 不再引导下载 MySQL Installer。",
   "notesUrl": "https://gewumind.com/",
   "files": {
@@ -21,6 +21,23 @@
         {
           "source": "proxy",
           "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.3/GewuMind-Harness-0.2.3.AppImage"
+        }
+      ]
+    },
+    "win": {
+      "name": "GewuMind-Harness-0.2.3.exe",
+      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.3/GewuMind-Harness-0.2.3.exe",
+      "size": 225041973,
+      "sha512": "s75SAV2jmXnBaXEqhl6A3ZaUU6nIVv/unSAFwf3Vd+JY6H2aTul2z3Ifh1oHwnj6f/fVjORdgIft1eNUDPOZuA==",
+      "sha256": "21a52efa01004ea7d9c12b014a4ec45eca1b61f638214d7f9ced2896a0832dc8",
+      "mirrors": [
+        {
+          "source": "proxy",
+          "url": "https://ghfast.top/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.3/GewuMind-Harness-0.2.3.exe"
+        },
+        {
+          "source": "proxy",
+          "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.3/GewuMind-Harness-0.2.3.exe"
         }
       ]
     }
