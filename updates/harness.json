@@ -3,7 +3,7 @@
   "product": "gewumind-harness",
   "channel": "stable",
   "version": "0.2.9",
-  "publishedAt": "2026-12-08T04:03:21Z",
+  "publishedAt": "2026-12-08T04:03:56Z",
   "notes": "无模型时启动提示添加模型；初始化完成后默认填入开工大吉/Lets get started 并自动提交构建；更新下载后自动静默安装；Windows 隐藏控制台窗口。",
   "notesUrl": "https://gewumind.com/",
   "files": {
@@ -21,6 +21,23 @@
         {
           "source": "proxy",
           "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.9/GewuMind-Harness-0.2.9.AppImage"
+        }
+      ]
+    },
+    "win": {
+      "name": "GewuMind-Harness-0.2.9.exe",
+      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.9/GewuMind-Harness-0.2.9.exe",
+      "size": 225018092,
+      "sha512": "lgNAWupnJtEHSMLsnFM7OyBfGHVDvsDB4OC9pe/QvLtAy1g5gmYahJV22XTVu6b8qc2+XnQGWKQy8xQiPv5XyA==",
+      "sha256": "339799a9ef0ab1ea0011c31deaf07cb241395fac24972852ad0fcc9d44becf34",
+      "mirrors": [
+        {
+          "source": "proxy",
+          "url": "https://ghfast.top/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.9/GewuMind-Harness-0.2.9.exe"
+        },
+        {
+          "source": "proxy",
+          "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.9/GewuMind-Harness-0.2.9.exe"
         }
       ]
     }
