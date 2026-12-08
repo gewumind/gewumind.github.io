@@ -3,7 +3,7 @@
   "product": "gewumind-harness",
   "channel": "stable",
   "version": "0.2.6",
-  "publishedAt": "2026-12-08T03:02:31Z",
+  "publishedAt": "2026-12-08T03:03:12Z",
   "notes": "数据库模式改为默认/自定义单选；自定义可填写 host/port/user/password/数据库名；保留免安装 MySQL 入口；优先使用本机 JDK，避免 JRE 下载超时。",
   "notesUrl": "https://gewumind.com/",
   "files": {
@@ -21,6 +21,23 @@
         {
           "source": "proxy",
           "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.6/GewuMind-Harness-0.2.6.AppImage"
+        }
+      ]
+    },
+    "win": {
+      "name": "GewuMind-Harness-0.2.6.exe",
+      "url": "https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.6/GewuMind-Harness-0.2.6.exe",
+      "size": 225022042,
+      "sha512": "uHUktacfW6ORICN5M0vvw2KHbtbng4rCVNm9mkjnienbTq7zrhmy0sw4PmPq72ZLV1c4gmqK+OLQHO8hk0AfyA==",
+      "sha256": "5d7e35ea57d526f907887f4fdc9f1e9a1dbb6cd3bbf5665da655763e3afa7d0a",
+      "mirrors": [
+        {
+          "source": "proxy",
+          "url": "https://ghfast.top/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.6/GewuMind-Harness-0.2.6.exe"
+        },
+        {
+          "source": "proxy",
+          "url": "https://gh-proxy.com/https://github.com/gewumind/gewumind.github.io/releases/download/harness-v0.2.6/GewuMind-Harness-0.2.6.exe"
         }
       ]
     }
